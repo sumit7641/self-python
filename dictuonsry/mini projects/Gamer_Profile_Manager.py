@@ -3,7 +3,7 @@ profile_manager = {
     "Favorite game": "Valorant",
     "Level": 204,
     "Coins": "1000 vp",
-    "Country": "Delhi"
+    "Country": "India"
 }
 
 # Prints orignal dictuonsry 
