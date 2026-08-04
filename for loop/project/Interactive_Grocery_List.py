@@ -6,3 +6,4 @@ while True:
     groceries.append(items)
     print(items)
     print(groceries)
+# woek on it next day
