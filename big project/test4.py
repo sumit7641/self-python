@@ -11,6 +11,6 @@ for student in students:
 print(marks)
 print(max(marks))
 print("Average marks: ",sum(marks)/len(marks))
-for key_data, value_data in students.items():
-    print(key_data, ":", value_data)
-
+for student in students:
+    for key_data, Value_data in student.items():
+        print(key_data, ":", Value_data)
